@@ -1,0 +1,14 @@
+{
+  "name": "eloquentjs",
+  "version": "1.0.0",
+  "description": "exercises",
+  "main": "null",
+  "scripts": {
+    "test": "standard && node ."
+  },
+  "devDependencies": {
+    "standard": "^17.1.2"
+  },
+  "author": "addiel juarez",
+  "license": "ISC"
+}
